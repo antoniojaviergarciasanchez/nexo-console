@@ -2,7 +2,7 @@
 
 **Web pública:** https://qartia-nexo-monitor.antoniojavier-56366.chatgpt.site
 
-El frontend público está publicado mediante Sites. El acceso directo desde el alojamiento al gateway del laboratorio está pendiente de resolver; la interfaz indica la falta de conexión y no inventa medidas. La versión local sigue recibiendo datos reales desde la red del laboratorio.
+La web pública está publicada mediante Sites. Los datos se envían por HTTPS desde un puente en el Mac del propietario: el Mac debe permanecer encendido, conectado y sin suspensión. Red y diagnóstico se actualizan cada 5 segundos; medidas cada 30 segundos. Si el puente se detiene, se muestra la falta de datos recientes. S8 sigue visible con su diagnóstico real. El puente también puede trasladarse a un servidor permanente siguiendo `lab-bridge/README.md`.
 
 Panel de supervisión de una motobomba con sensores triaxiales SICK MPB10, concentrador SIG300 y enlace NExo. Incluye una cámara, esquema interactivo y lecturas X/Y/Z en una pantalla de escritorio.
 
