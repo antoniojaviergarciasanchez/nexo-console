@@ -1,5 +1,9 @@
 # NEXO Console · Qartia
 
+**Web pública:** https://qartia-nexo-monitor.antoniojavier-56366.chatgpt.site
+
+El frontend público está publicado mediante Sites. El acceso directo desde el alojamiento al gateway del laboratorio está pendiente de resolver; la interfaz indica la falta de conexión y no inventa medidas. La versión local sigue recibiendo datos reales desde la red del laboratorio.
+
 Panel de supervisión de una motobomba con sensores triaxiales SICK MPB10, concentrador SIG300 y enlace NExo. Incluye una cámara, esquema interactivo y lecturas X/Y/Z en una pantalla de escritorio.
 
 ## Ejecutar
